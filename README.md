@@ -24,7 +24,6 @@ built on top of it.
 - [Failure notifications](#failure-notifications)
 - [Environment check](#environment-check)
 - [Reset](#reset)
-- [Demo deliverable](#demo-deliverable)
 
 ## Architecture
 
