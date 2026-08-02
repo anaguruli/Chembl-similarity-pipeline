@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Environment files
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Airflow
+airflow/logs/
+logs/
+airflow-services.log
+
+# Docker
+*.pid
+
+# Database
+postgres-data/
+
+# AWS
+.aws/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Data files
+*.parquet
+*.csv
+
+# Secrets
+*.pem
+*.key
